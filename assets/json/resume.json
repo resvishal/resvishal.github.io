@@ -4,11 +4,10 @@
     "label": "Project Associate",
     "image": "",
     "email": "vishalwork19@gmail.com",
-    "phone": "+91 7018952676",
     "url": "https://resvishal.github.io",
-    "summary": "Computational structural biology researcher working on protein structure-function relationships using molecular simulations and binding free-energy analysis. Focus on tuberculosis drug discovery.",
+    "summary": "Structural bioinformatics researcher. I study how protein structure, motion and ligand binding shape function in pathogen proteins, using molecular simulations and free-energy methods. I work on drug discovery against Mycobacterium tuberculosis, and I am moving toward de novo protein design.",
     "location": {
-      "city": "Dharamshala",
+      "city": "Palampur",
       "region": "Himachal Pradesh",
       "countryCode": "IN"
     },
@@ -25,13 +24,24 @@
       "name": "CSIR-Institute of Himalayan Bioresource Technology",
       "position": "Project Associate-I",
       "url": "https://www.ihbt.res.in/",
-      "startDate": "2024-08-01",
+      "startDate": "2025-08-01",
       "endDate": "",
-      "summary": "Structure-based drug discovery for Mycobacterium tuberculosis using molecular docking, MD simulations, and binding free energy calculations.",
+      "summary": "Structural Bioinformatics Lab, Palampur. Mentor: Dr. Rituraj Purohit.",
       "highlights": [
-        "Virtual screening of natural product libraries",
-        "MM/PBSA and ABFE workflow analysis",
-        "Resistance mutation studies"
+        "Protein-ligand recognition and binding stability in M. tuberculosis targets, by simulation and free-energy methods",
+        "Effects of resistance mutations on protein motion and ligand binding",
+        "Natural-product screening with docking, MD, enhanced sampling and free-energy methods"
+      ]
+    },
+    {
+      "name": "Department of Bioinformatics, Pondicherry University",
+      "position": "Master's Thesis",
+      "startDate": "2024-02",
+      "endDate": "2024-05",
+      "summary": "Exploring inhibitors for Dengue NS2B/NS3 protease: a structural bioinformatics approach. Mentor: Dr. M. Suresh Kumar.",
+      "highlights": [
+        "Docking and MD of inhibitor binding in the protease",
+        "Protein expression, purification and structural characterisation"
       ]
     }
   ],
@@ -57,35 +67,90 @@
       "score": "76.2%"
     }
   ],
+  "awards": [
+    {
+      "title": "Merit-cum-Means Scholarship",
+      "date": "2023",
+      "awarder": "Pondicherry University",
+      "summary": "Based on entrance ranking and financial criteria."
+    },
+    {
+      "title": "Merit Scholarship Eligibility",
+      "date": "2022",
+      "awarder": "Pondicherry University",
+      "summary": "Entrance rank 5th among incoming M.Sc. Bioinformatics students."
+    }
+  ],
   "publications": [
     {
       "name": "Multiscale Simulation-Based Screening of 4'-Phosphopantetheinyl Transferase Inhibitors in Mycobacterium tuberculosis",
       "publisher": "International Journal of Biological Macromolecules",
-      "releaseDate": "2025",
+      "releaseDate": "2026",
       "url": "",
-      "summary": "Under review"
+      "summary": "Kumar V.#, Singh R.#, Purohit R. Under review. # equal contribution."
+    },
+    {
+      "name": "Identification of Mutation-Resilient Natural Candidates Targeting Mycobacterium tuberculosis Pantothenate Kinase",
+      "publisher": "Computer Methods and Programs in Biomedicine",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "Kumar V.#, Singh R.#, Purohit R. Submitted. # equal contribution."
+    },
+    {
+      "name": "Structure-Based Identification and Thermodynamic Validation of Natural-Product Inhibitors Targeting the ATP-Binding Pocket of Mycobacterium tuberculosis PknB",
+      "publisher": "Journal of the Taiwan Institute of Chemical Engineers",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "Kumar V., Purohit R. Submitted."
     }
   ],
   "skills": [
     {
-      "name": "Molecular Simulation",
-      "level": "Advanced",
+      "name": "Structural Bioinformatics and Modelling",
+      "keywords": [
+        "Schrödinger Glide",
+        "AutoDock",
+        "Discovery Studio/CDOCKER",
+        "MODELLER",
+        "SWISS-MODEL",
+        "AlphaFold",
+        "I-TASSER",
+        "Virtual screening and ADMET filtering"
+      ]
+    },
+    {
+      "name": "Molecular Simulation and Free Energy",
       "keywords": [
         "GROMACS",
-        "AutoDock",
-        "Schrödinger Suite",
-        "MM/PBSA",
-        "ABFE workflows"
+        "Steered MD",
+        "Umbrella sampling",
+        "MM/PBSA and MM/GBSA",
+        "ABFE (BAR/MBAR)",
+        "Trajectory analysis"
+      ]
+    },
+    {
+      "name": "Protein Design (learning)",
+      "keywords": [
+        "RoseTTAFold",
+        "BindCraft",
+        "Martini coarse-grained modelling"
       ]
     },
     {
       "name": "Programming",
-      "level": "Intermediate",
       "keywords": [
         "Python",
         "R",
-        "Bash scripting",
-        "Linux/Unix"
+        "Bash",
+        "Linux and HPC"
+      ]
+    },
+    {
+      "name": "Laboratory",
+      "keywords": [
+        "Recombinant protein expression and purification",
+        "SDS-PAGE"
       ]
     }
   ],
@@ -106,7 +171,9 @@
         "Drug discovery",
         "Tuberculosis",
         "Protein dynamics",
-        "Badminton"
+        "Molecular recognition",
+        "De novo protein design",
+        "Coarse-grained modelling"
       ]
     }
   ]
