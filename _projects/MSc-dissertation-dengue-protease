@@ -1,68 +1,107 @@
 ---
 layout: page
 title: Dengue protease
-description: My master's thesis. Docking and simulation of inhibitors for the dengue NS2B/NS3 protease, and lab work that did not give a clear answer.
+description: My master's thesis. In-silico screening of inhibitors for a dengue enzyme, and lab work that did not give a clear answer.
 importance: 3
 category: research
 ---
 
-*Master's thesis, Department of Bioinformatics, Pondicherry University, Feb to May 2024. Supervisor: Dr. M. Suresh Kumar.*
+<style>
+.pj-meta{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--global-text-color-light);margin:0 0 1.2rem}
+.pj-lead{font-size:1.3rem;line-height:1.6;margin:0 0 2rem;max-width:40rem}
+.pj-stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--global-divider-color);border-bottom:1px solid var(--global-divider-color);margin:2rem 0}
+.pj-stat{padding:1.2rem .5rem;text-align:center}
+.pj-stat+.pj-stat{border-left:1px solid var(--global-divider-color)}
+.pj-num{display:block;font-size:2.6rem;font-weight:300;line-height:1}
+.pj-lab{display:block;margin-top:.6rem;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--global-text-color-light)}
+.pj-tracks{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin:1.5rem 0 2rem}
+.pj-track h4{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--global-text-color-light);border-bottom:1px solid var(--global-divider-color);padding-bottom:.5rem}
+.pj-track ol{padding-left:1.2rem;font-size:.95rem;line-height:1.6}
+.pj-track li{margin-bottom:.6rem}
+.pj-table{width:100%;border-collapse:collapse;font-size:.92rem;margin:1.5rem 0 .5rem}
+.pj-table th{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:400;color:var(--global-text-color-light);text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--global-text-color)}
+.pj-table td{padding:.65rem .6rem;border-bottom:1px solid var(--global-divider-color)}
+.pj-cap{font-size:.8rem;color:var(--global-text-color-light);margin:.6rem 0 1.5rem}
+.pj-note{border-left:2px solid var(--global-theme-color);padding:.2rem 0 .2rem 1.2rem;margin:1.5rem 0;font-size:1.05rem;line-height:1.7}
+@media(max-width:576px){.pj-stats{grid-template-columns:repeat(2,1fr)}.pj-stat:nth-child(3){border-left:0}.pj-stat:nth-child(n+3){border-top:1px solid var(--global-divider-color)}.pj-tracks{grid-template-columns:1fr}}
+</style>
 
-## In short
+<p class="pj-meta">Master's thesis · Pondicherry University · Feb to May 2024 · Supervisor Dr. M. Suresh Kumar</p>
 
-I looked for small molecules that might block the dengue virus protease NS2B/NS3. I docked compounds into it, simulated the best ones, and tried to confirm the work in the lab. I made and purified the protein. The crystals and the NMR did not give a clear result, so the candidates stayed predictions.
+<p class="pj-lead">I looked for molecules that might block the enzyme dengue virus uses to cut its own proteins. The computer work gave candidates. The lab work did not confirm them.</p>
 
-## Background
+<div class="pj-stats">
+<div class="pj-stat"><span class="pj-num">35</span><span class="pj-lab">compounds docked</span></div>
+<div class="pj-stat"><span class="pj-num">6</span><span class="pj-lab">scored best</span></div>
+<div class="pj-stat"><span class="pj-num">5</span><span class="pj-lab">simulated</span></div>
+<div class="pj-stat"><span class="pj-num">0</span><span class="pj-lab">confirmed in the lab</span></div>
+</div>
 
-About 400 million people catch dengue each year, and no drug treats it. Care is supportive: rest, fluids and pain relief.
+## The target
 
-The virus builds its proteins as one long chain, then cuts the chain into working pieces. NS3 does the cutting, and it needs a partner, NS2B, to work. Blocking this cutter should stop the virus from making itself. The protease has three key residues in its active site: His51, Asp75 and Ser135.
+About 400 million people catch dengue each year, and no drug treats it. The virus makes its proteins as one long chain, then cuts the chain into working pieces. The enzyme that cuts is NS3, and it needs a partner, NS2B, to work. Block the cutter, and the virus cannot make itself.
 
-My four aims were to find possible inhibitors, to dock them, to test the stability of the protein and its complexes by simulation, and to solve the structure of the protein with a ligand by NMR.
+## The work, in two tracks
 
-## Methods
+<div class="pj-tracks">
+<div class="pj-track">
+<h4>On the computer</h4>
+<ol>
+<li>Start from the crystal structure 2FOM. Several segments are missing, so I rebuilt them with MODELLER and refined the loops with ModLoop.</li>
+<li>Dock 35 compounds from earlier papers with Glide (XP mode). Isatins were among them, because work on the related Zika enzyme linked them to antiviral action.</li>
+<li>Check the best six for drug-likeness with SwissADME, admetSAR and pkCSM.</li>
+<li>Simulate the enzyme alone for 50 ns, and each complex for 20 ns (GROMACS, AMBER force field, TIP3P water).</li>
+</ol>
+</div>
+<div class="pj-track">
+<h4>In the lab</h4>
+<ol>
+<li>Make the enzyme in <em>E. coli</em> (strain SG13009).</li>
+<li>Purify it on a nickel column and check it on a gel.</li>
+<li>Set up crystallisation trials, to solve its structure.</li>
+<li>Record NMR spectra of the enzyme alone and with isatin at two ratios, 1:100 and 1:300.</li>
+</ol>
+</div>
+</div>
 
-**The protein model.** I started from the crystal structure 2FOM. It lacks several segments, in both chains, so I rebuilt them with MODELLER and refined the loops with ModLoop. I checked the model with Ramachandran plots and the DOPE score.
+## What came out
 
-**Docking.** I docked 35 compounds that earlier papers had reported as binders, with Glide in XP mode. Isatin derivatives were among them, because earlier work on the related Zika protease linked them to antiviral action. Six compounds scored best.
+<div style="overflow-x:auto">
+<table class="pj-table">
+<thead><tr><th>Compound</th><th>Glide XP score</th><th>Predicted gut absorption</th><th>Hydrogen bonds kept in simulation</th></tr></thead>
+<tbody>
+<tr><td>Flavone glycoside (compound 1)</td><td>-10.49</td><td>31%</td><td>not simulated</td></tr>
+<tr><td>Eriocitrin</td><td>-6.81</td><td>36%</td><td>three or more</td></tr>
+<tr><td>5-Bromoisatin</td><td>-4.39</td><td>93%</td><td>one</td></tr>
+<tr><td>7-Methylisatin</td><td>-4.30</td><td>90%</td><td>none</td></tr>
+<tr><td>7-Trifluoromethylisatin</td><td>-4.23</td><td>91%</td><td>none</td></tr>
+<tr><td>Isatin</td><td>-4.15</td><td>88%</td><td>one</td></tr>
+</tbody>
+</table>
+</div>
 
-**Drug-likeness.** I checked the six with SwissADME, admetSAR and pkCSM, against Lipinski's Rule of Five.
+<p class="pj-cap">Absorption values are predictions from web servers, not measurements.</p>
 
-**Simulation.** I ran GROMACS with the AMBER force field and TIP3P water. The protein alone ran for 50 ns. Each complex ran for 20 ns. Ligand parameters came from the ATB server.
+The two large molecules scored best, but they break the Rule of Five and are predicted to absorb poorly. The four isatins scored lower and looked better on drug-likeness.
 
-**Lab work.** I expressed the protease in *E. coli* strain SG13009, purified it on a Ni-NTA column, and checked it on an SDS-PAGE gel. I then set up crystallisation trials and took NMR spectra of the protein alone and with isatin at two ratios, 1:100 and 1:300.
+**The enzyme.** The gel showed strong bands near the expected size, about 26.6 kDa, in the best fractions. The enzyme was pure enough to use.
 
-## Results
+**The enzyme alone, in simulation.** It drifted for about 27 ns, then held near 0.4 nm from its start for the next 15 ns. A few loops moved most.
 
-**1. The protein.** The gel showed strong bands at the expected size, about 26.6 kDa. The best elution fractions gave clean bands, so the protein was pure enough to use.
+**The complexes.** Backbone RMSD ran between about 0.2 and 0.5 nm and rose slowly at the end, so 20 ns was too short to call any of them settled. Most ligands calmed the flexible loops. 7-Methylisatin changed them least.
 
-**2. Docking and drug-likeness.** Six compounds went forward.
+## What did not work
 
-| Compound | Glide XP score | Predicted gut absorption | Hydrogen bonds kept in simulation |
-|---|---|---|---|
-| Flavone glycoside (compound 1) | -10.49 | 31% | not simulated |
-| Eriocitrin | -6.81 | 36% | three or more |
-| 5-Bromoisatin | -4.39 | 93% | one |
-| 7-Methylisatin | -4.30 | 90% | none |
-| 7-Trifluoromethylisatin | -4.23 | 91% | none |
-| Isatin | -4.15 | 88% | one |
-
-The two large molecules scored best, but they break the Rule of Five and the tools predict poor absorption. The four isatins scored lower and looked better on drug-likeness. Absorption values are predictions from web servers, not measurements.
-
-**3. Simulation of the protein alone.** The protein drifted for about 27 ns, then settled near 0.4 nm from its start for the next 15 ns. A few loop regions moved most.
-
-**4. Simulation of the complexes.** The backbone RMSD of the five complexes ran between about 0.2 and 0.5 nm and rose slowly near the end. So 20 ns was too short to call any of them settled. Most ligands lowered the motion of the flexible loops, and 7-methylisatin changed it least. Only eriocitrin, 5-bromoisatin and isatin kept hydrogen bonds with the protein.
-
-**5. Crystals.** I set up trials under many conditions. They gave irregular crystal-like material, and none was good enough to give a structure.
-
-**6. NMR.** The spectra, for the protein alone and with isatin at both ratios, contained peaks I could not assign. I could not compare the protein with and without ligand, so the binding was not confirmed.
+<div class="pj-note">
+<p>The crystals were irregular, and none could give a structure. The NMR spectra held peaks I could not assign, so I could not compare the enzyme with and without isatin. The candidates stayed predictions.</p>
+</div>
 
 ## What I take from it
 
-Docking gave names, and simulation tested them. Two docked poses showed hydrogen bonds that did not last in simulation. I had no lab result to decide which view was right. That is why I now check docking results with longer runs and free-energy calculations.
+Docking gave names, and simulation tested them. Two docked poses showed hydrogen bonds that did not last in simulation, and I had no lab result to say which view was right. That is why I now check docking with longer runs and free-energy calculations.
 
 ## If I did it again
 
 - Run each complex for longer, and repeat it.
 - Add binding free-energy calculations to rank the ligands.
-- Fix the protein sample for NMR before spending more time on spectra.
+- Fix the enzyme sample for NMR before spending more time on spectra.
