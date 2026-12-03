@@ -79,7 +79,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "projects-stopping-pptt",
+          title: 'Stopping PptT',
+          description: "A simulation screen for inhibitors of an enzyme M. tuberculosis needs to survive.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pptt/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
