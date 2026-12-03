@@ -81,7 +81,7 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-dengue-protease",
           title: 'Dengue protease',
-          description: "My master&#39;s thesis. Docking and simulation of inhibitors for the dengue NS2B/NS3 protease, and lab work that did not give a clear answer.",
+          description: "My master&#39;s thesis. Computer screening of inhibitors for a dengue enzyme, and lab work that did not give a clear answer.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/MSc-dissertation-dengue-protease/";
             },},{id: "projects-stopping-pptt",
