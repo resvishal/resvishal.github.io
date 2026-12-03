@@ -80,11 +80,18 @@ ninja.data = [{
           window.open("mailto:%76%69%73%68%61%6C%72%6A%69@%62%69%63%70%75.%65%64%75.%69%6E", "_blank");
         },
       },{
-        id: 'social-instagram',
-        title: 'Instagram',
+        id: 'social-github',
+        title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://instagram.com/ai.chadvishal", "_blank");
+          window.open("https://github.com/resvishal", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/resvishal", "_blank");
         },
       },{
         id: 'social-rss',
