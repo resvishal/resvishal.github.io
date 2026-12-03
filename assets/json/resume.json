@@ -81,29 +81,7 @@
       "summary": "Entrance rank 5th among incoming M.Sc. Bioinformatics students."
     }
   ],
-  "publications": [
-    {
-      "name": "Multiscale Simulation-Based Screening of 4'-Phosphopantetheinyl Transferase Inhibitors in Mycobacterium tuberculosis",
-      "publisher": "International Journal of Biological Macromolecules",
-      "releaseDate": "2026",
-      "url": "",
-      "summary": "Kumar V.#, Singh R.#, Purohit R. Under review. # equal contribution."
-    },
-    {
-      "name": "Identification of Mutation-Resilient Natural Candidates Targeting Mycobacterium tuberculosis Pantothenate Kinase",
-      "publisher": "Computer Methods and Programs in Biomedicine",
-      "releaseDate": "2026",
-      "url": "",
-      "summary": "Kumar V.#, Singh R.#, Purohit R. Submitted. # equal contribution."
-    },
-    {
-      "name": "Structure-Based Identification and Thermodynamic Validation of Natural-Product Inhibitors Targeting the ATP-Binding Pocket of Mycobacterium tuberculosis PknB",
-      "publisher": "Journal of the Taiwan Institute of Chemical Engineers",
-      "releaseDate": "2026",
-      "url": "",
-      "summary": "Kumar V., Purohit R. Submitted."
-    }
-  ],
+  
   "skills": [
     {
       "name": "Structural Bioinformatics and Modelling",
