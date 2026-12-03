@@ -1,0 +1,68 @@
+---
+layout: page
+title: Dengue protease
+description: My master's thesis. Docking and simulation of inhibitors for the dengue NS2B/NS3 protease, and lab work that did not give a clear answer.
+importance: 3
+category: research
+---
+
+*Master's thesis, Department of Bioinformatics, Pondicherry University, Feb to May 2024. Supervisor: Dr. M. Suresh Kumar.*
+
+## In short
+
+I looked for small molecules that might block the dengue virus protease NS2B/NS3. I docked compounds into it, simulated the best ones, and tried to confirm the work in the lab. I made and purified the protein. The crystals and the NMR did not give a clear result, so the candidates stayed predictions.
+
+## Background
+
+About 400 million people catch dengue each year, and no drug treats it. Care is supportive: rest, fluids and pain relief.
+
+The virus builds its proteins as one long chain, then cuts the chain into working pieces. NS3 does the cutting, and it needs a partner, NS2B, to work. Blocking this cutter should stop the virus from making itself. The protease has three key residues in its active site: His51, Asp75 and Ser135.
+
+My four aims were to find possible inhibitors, to dock them, to test the stability of the protein and its complexes by simulation, and to solve the structure of the protein with a ligand by NMR.
+
+## Methods
+
+**The protein model.** I started from the crystal structure 2FOM. It lacks several segments, in both chains, so I rebuilt them with MODELLER and refined the loops with ModLoop. I checked the model with Ramachandran plots and the DOPE score.
+
+**Docking.** I docked 35 compounds that earlier papers had reported as binders, with Glide in XP mode. Isatin derivatives were among them, because earlier work on the related Zika protease linked them to antiviral action. Six compounds scored best.
+
+**Drug-likeness.** I checked the six with SwissADME, admetSAR and pkCSM, against Lipinski's Rule of Five.
+
+**Simulation.** I ran GROMACS with the AMBER force field and TIP3P water. The protein alone ran for 50 ns. Each complex ran for 20 ns. Ligand parameters came from the ATB server.
+
+**Lab work.** I expressed the protease in *E. coli* strain SG13009, purified it on a Ni-NTA column, and checked it on an SDS-PAGE gel. I then set up crystallisation trials and took NMR spectra of the protein alone and with isatin at two ratios, 1:100 and 1:300.
+
+## Results
+
+**1. The protein.** The gel showed strong bands at the expected size, about 26.6 kDa. The best elution fractions gave clean bands, so the protein was pure enough to use.
+
+**2. Docking and drug-likeness.** Six compounds went forward.
+
+| Compound | Glide XP score | Predicted gut absorption | Hydrogen bonds kept in simulation |
+|---|---|---|---|
+| Flavone glycoside (compound 1) | -10.49 | 31% | not simulated |
+| Eriocitrin | -6.81 | 36% | three or more |
+| 5-Bromoisatin | -4.39 | 93% | one |
+| 7-Methylisatin | -4.30 | 90% | none |
+| 7-Trifluoromethylisatin | -4.23 | 91% | none |
+| Isatin | -4.15 | 88% | one |
+
+The two large molecules scored best, but they break the Rule of Five and the tools predict poor absorption. The four isatins scored lower and looked better on drug-likeness. Absorption values are predictions from web servers, not measurements.
+
+**3. Simulation of the protein alone.** The protein drifted for about 27 ns, then settled near 0.4 nm from its start for the next 15 ns. A few loop regions moved most.
+
+**4. Simulation of the complexes.** The backbone RMSD of the five complexes ran between about 0.2 and 0.5 nm and rose slowly near the end. So 20 ns was too short to call any of them settled. Most ligands lowered the motion of the flexible loops, and 7-methylisatin changed it least. Only eriocitrin, 5-bromoisatin and isatin kept hydrogen bonds with the protein.
+
+**5. Crystals.** I set up trials under many conditions. They gave irregular crystal-like material, and none was good enough to give a structure.
+
+**6. NMR.** The spectra, for the protein alone and with isatin at both ratios, contained peaks I could not assign. I could not compare the protein with and without ligand, so the binding was not confirmed.
+
+## What I take from it
+
+Docking gave names, and simulation tested them. Two docked poses showed hydrogen bonds that did not last in simulation. I had no lab result to decide which view was right. That is why I now check docking results with longer runs and free-energy calculations.
+
+## If I did it again
+
+- Run each complex for longer, and repeat it.
+- Add binding free-energy calculations to rank the ligands.
+- Fix the protein sample for NMR before spending more time on spectra.
