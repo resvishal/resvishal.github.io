@@ -13,11 +13,10 @@ contact_note: >
 
 description: >
   Computational biologist at CSIR-IHBT working on drug discovery for tuberculosis 
-  using molecular dynamic simulations,enhanced sampling and free energy methods
+  using molecular dynamics simulations,enhanced sampling and free energy methods.
 
 
 footer_text: >
-  © 2026 Vishal Kumar
 keywords: drug-discovery, tuberculosis, bioinformatics # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
