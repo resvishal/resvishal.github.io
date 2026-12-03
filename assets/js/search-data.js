@@ -79,7 +79,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-stopping-pptt",
+          section: "News",},{id: "projects-dengue-protease",
+          title: 'Dengue protease',
+          description: "My master&#39;s thesis. Docking and simulation of inhibitors for the dengue NS2B/NS3 protease, and lab work that did not give a clear answer.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/MSc-dissertation-dengue-protease/";
+            },},{id: "projects-stopping-pptt",
           title: 'Stopping PptT',
           description: "A simulation screen for inhibitors of an enzyme M. tuberculosis needs to survive.",
           section: "Projects",handler: () => {
