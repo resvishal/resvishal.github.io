@@ -40,6 +40,15 @@ Because it is unfair. We could beat it if we cared enough. Its proteins are also
 ## What I want to learn next
 
 I want to move from screening existing molecules to designing new ones. My plan is to combine de novo design with coarse-grained simulation, so I can test designs at a scale that atom-level runs cannot reach.
+
+## Papers not out yet
+
+Three manuscripts are with journals. I will link them here when they come out. The topics:
+
+- A multiscale simulation screen for inhibitors of a TB enzyme.
+- Natural compounds that keep working against mutant forms of a TB enzyme.
+- Natural-product inhibitors for the ATP pocket of a TB kinase, addressing activation loop dynamics.
+
 ## Outside the lab
 
 I play badminton when I can find a court and someone willing to lose. I walk in the mountains. I rarely watch new films. A simulation can run for days, and I end up rewatching INTERSTELLAR (for the 50th time now).
