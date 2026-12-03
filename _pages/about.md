@@ -45,9 +45,9 @@ I want to move from screening existing molecules to designing new ones. My plan 
 
 Three manuscripts are with journals. I will link them here when they come out. The topics:
 
-- A multiscale simulation screen for inhibitors of a TB enzyme.
-- Natural compounds that keep working against mutant forms of a TB enzyme.
-- Natural-product inhibitors for the ATP pocket of a TB kinase, addressing activation loop dynamics.
+- A multiscale simulation screen for inhibitors of a TB enzyme
+- Natural compounds that keep working against mutant forms of a TB enzyme
+- Natural-product inhibitors for the ATP pocket of a TB kinase, addressing activation loop dynamics
 
 ## Outside the lab
 
