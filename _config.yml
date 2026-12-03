@@ -17,9 +17,7 @@ description: >
 
 
 footer_text: >
-  © 2026 Vishal Kumar — Powered by 
-  <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 
-  and hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>
+  © 2026 Vishal Kumar
 keywords: drug-discovery, tuberculosis, bioinformatics # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🧠 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
