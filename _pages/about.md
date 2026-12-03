@@ -30,7 +30,7 @@ In my master's in Pondicherry I studied a dengue virus protein. I got a result, 
 - **Docking:** I test which small molecules fit a protein's pocket.
 - **Free energy:** I estimate how tightly a molecule holds on.
 - **Structures:** I look at them in [PyMOL](https://www.pymol.org/) until my eyes hurt.
-- - **Protein design:** I am learning de novo design with RoseTTAFold and BindCraft, to build binders from scratch rather than only screen for them.
+- **Protein design:** I am learning de novo design with RoseTTAFold and BindCraft, to build binders from scratch rather than only screen for them.
 - **Coarse-grained models:** I am learning Martini from tutorials. It lets me simulate larger systems for longer than atom-level runs allow.
 
 ## Why TB?
