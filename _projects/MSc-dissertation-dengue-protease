@@ -37,11 +37,11 @@ category: research
 <div class="pj-stat"><span class="pj-num">0</span><span class="pj-lab">confirmed in the lab</span></div>
 </div>
 
-## The target
+# The target
 
 About 400 million people catch dengue each year, and no drug treats it. The virus makes its proteins as one long chain, then cuts the chain into working pieces. The enzyme that cuts is NS3, and it needs a partner, NS2B, to work. Block the cutter, and the virus cannot make itself.
 
-## The work, in two tracks
+# The work, in two tracks
 
 <div class="pj-tracks">
 <div class="pj-track">
@@ -64,7 +64,7 @@ About 400 million people catch dengue each year, and no drug treats it. The viru
 </div>
 </div>
 
-## What came out
+# What came out
 
 <div style="overflow-x:auto">
 <table class="pj-table">
@@ -90,17 +90,17 @@ The two large molecules scored best, but they break the Rule of Five and are pre
 
 **The complexes.** Backbone RMSD ran between about 0.2 and 0.5 nm and rose slowly at the end, so 20 ns was too short to call any of them settled. Most ligands calmed the flexible loops. 7-Methylisatin changed them least.
 
-## What did not work
+# What did not work
 
 <div class="pj-note">
 <p>The crystals were irregular, and none could give a structure. The NMR spectra held peaks I could not assign, so I could not compare the enzyme with and without isatin. The candidates stayed predictions.</p>
 </div>
 
-## What I take from it
+# What I take from it
 
 Docking gave names, and simulation tested them. Two docked poses showed hydrogen bonds that did not last in simulation, and I had no lab result to say which view was right. That is why I now check docking with longer runs and free-energy calculations.
 
-## If I did it again
+# If I did it again
 
 - Run each complex for longer, and repeat it.
 - Add binding free-energy calculations to rank the ligands.
